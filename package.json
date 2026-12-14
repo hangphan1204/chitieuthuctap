@@ -1,0 +1,9 @@
+{
+  "name": "so-tien-nhom-thuc-tap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sổ chi tiêu nhóm đồng bộ online trên Vercel",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  }
+}
